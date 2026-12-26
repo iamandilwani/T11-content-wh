@@ -399,6 +399,11 @@ const TRAVEL_ELEVEN_DATA = {
         title: "Part Time Meta Ads Specialist",
         status: "Open",
         description: "Managing Instagram and Facebook ad campaigns, lead generation, and campaign optimization."
+      },
+      {
+        title: "Travel Sales Executive",
+        status: "Open",
+        description: "Handling travel inquiries, lead follow-ups, and converting inquiries into group trip bookings."
       }
     ],
     closed_roles: [
@@ -411,52 +416,88 @@ const TRAVEL_ELEVEN_DATA = {
         status: "Hired / Applications Closed"
       }
     ],
-    note: "Social Media Intern and Video Editor roles are ALREADY HIRED. We are currently accepting applications ONLY for Part Time Meta Ads Specialist. DO NOT share any email address for hiring under any circumstance; direct candidates exclusively to the application form.",
-    next_steps: "Please fill out our application form here: https://tally.so/r/Eq5P4N. Once submitted, our team will review your application and reach out for next steps."
+    note: "Social Media Intern and Video Editor roles are ALREADY HIRED. We are currently accepting applications ONLY for Part Time Meta Ads Specialist and Travel Sales Executive. DO NOT share the application form link directly in the first message—first tell them about the open roles and ask if they are interested. Share https://tally.so/r/Eq5P4N ONLY after they confirm (say yes / express interest in one of the open roles / ask to apply). DO NOT share any email address for hiring under any circumstance.",
+    next_steps: "Only after the applicant confirms interest / says yes, share the application form: https://tally.so/r/Eq5P4N. Once submitted, our team will review their application and reach out for next steps."
   },
   group_departures: [
+    {
+      id: "shangarh",
+      name: "Shangarh & Shoja",
+      location: "Sainj & Seraj Valley, Himachal Pradesh",
+      duration: "4D / 2N Stay",
+      startDay: "Thu",
+      groupSize: "6-15 people",
+      tags: ["Shangarh Meadows", "Shoja & Jibhi"],
+      description: "Offbeat Himachal escape from Delhi via Aut Volvo covering Shangarh meadows, Barshangarh waterfall, Shoja village & waterfall, and Jibhi market.",
+      price: "₹9,999/-",
+      dates: [
+        { label: "07 Jan '27", status: "Available" },
+        { label: "14 Jan '27", status: "Available" },
+        { label: "21 Jan '27", status: "Available" },
+        { label: "04 Feb '27", status: "Available" },
+        { label: "18 Feb '27", status: "Available" },
+        { label: "11 Mar '27", status: "Available" },
+        { label: "25 Mar '27", status: "Available" }
+      ],
+      link: "https://traveleleven.in/itinerary/shangarh"
+    },
+    {
+      id: "kalpa",
+      name: "Kalpa & Chitkul",
+      location: "Kinnaur Valley, Himachal Pradesh",
+      duration: "4D / 2N Stay",
+      startDay: "Thu",
+      groupSize: "6-15 people",
+      tags: ["Kinner Kailash", "Last Indian Village"],
+      description: "Scenic Kinnaur journey from Delhi via Tapri exploring Kalpa village & temple, Sangla Valley, Rakchham, and Chitkul along the Baspa River.",
+      price: "₹10,999/-",
+      dates: [
+        { label: "14 Jan '27", status: "Available" },
+        { label: "28 Jan '27", status: "Available" },
+        { label: "11 Feb '27", status: "Available" },
+        { label: "25 Feb '27", status: "Available" },
+        { label: "04 Mar '27", status: "Available" },
+        { label: "18 Mar '27", status: "Available" }
+      ],
+      link: "https://traveleleven.in/itinerary/kalpa"
+    },
     {
       id: "workation",
       name: "Hidden Himachal",
       location: "Himachal Pradesh",
-      duration: "3D Weekend / 7D Workation",
+      duration: "3D / 7D",
+      startDay: "Thu",
       groupSize: "6-15 people",
       tags: ["Weekend & Workation", "Himachal"],
       description: "Offbeat mountain escape in Himachal Pradesh. Choose between a 3-day weekend trip or a 7-day slow workation with homestay stay, forest summit trek & kitchen access.",
       price: "₹9,999/-",
       dates: [
-        { label: "19 Nov '26", status: "Available" }
+        { label: "14 Jan '27", status: "Available" },
+        { label: "28 Jan '27", status: "Available" },
+        { label: "11 Feb '27", status: "Available" },
+        { label: "25 Feb '27", status: "Available" },
+        { label: "11 Mar '27", status: "Available" },
+        { label: "25 Mar '27", status: "Available" }
       ],
       link: "https://traveleleven.in/itinerary/workation"
-    },
-    {
-      id: "bhutan",
-      name: "Bhutan Expedition",
-      location: "Bhutan (Thimphu, Punakha, Paro)",
-      duration: "8D/7N",
-      groupSize: "6-15 people",
-      tags: ["Bhutan with Phobjikha Valley", "Tiger's Nest Hike", "Flights Included"],
-      description: "An 8-day Himalayan journey through Bhutan's sacred valleys, ancient dzongs, Phobjikha glacial meadows, and the iconic cliffside Tiger's Nest Monastery.",
-      price: "₹42,999/-",
-      dates: [
-        { label: "21 Nov '26", status: "Available" },
-        { label: "19 Dec '26", status: "Available" }
-      ],
-      link: "https://traveleleven.in/itinerary/bhutan"
     },
     {
       id: "kasardevi",
       name: "Kasar Devi & Chitai Golu",
       location: "Almora, Uttarakhand",
       duration: "3 Days",
+      startDay: "Fri",
       groupSize: "6-15 people",
       tags: ["Geomagnetic Ridge", "Spiritual", "Chitai Golu", "Jageshwar Dham"],
       description: "Spiritual Kumaon weekend escape to the cosmic ridge of Kasar Devi, Chitai Golu Devta bell temple, and ancient Jageshwar Dham.",
       price: "₹8,999/-",
       dates: [
-        { label: "20 Nov '26", status: "Available" },
-        { label: "27 Nov '26", status: "Available" },
-        { label: "04 Dec '26", status: "Available" }
+        { label: "08 Jan '27", status: "Available" },
+        { label: "22 Jan '27", status: "Available" },
+        { label: "12 Feb '27", status: "Available" },
+        { label: "26 Feb '27", status: "Available" },
+        { label: "05 Mar '27", status: "Available" },
+        { label: "19 Mar '27", status: "Available" }
       ],
       link: "https://traveleleven.in/itinerary/kasardevi"
     },
@@ -465,32 +506,75 @@ const TRAVEL_ELEVEN_DATA = {
       name: "Munsiyari & Kasar Devi",
       location: "Kumaon, Uttarakhand",
       duration: "4 Days",
+      startDay: "Thu",
       groupSize: "6-15 people",
       tags: ["Panchachuli Range", "Birthi Falls", "Kasar Devi"],
       description: "4-day Kumaon expedition facing the 5 snow-capped Panchachuli peaks with Birthi Falls & Kasar Devi stopover.",
       price: "₹11,999/-",
       dates: [
-        { label: "25 Nov '26", status: "Available" },
-        { label: "09 Dec '26", status: "Available" },
-        { label: "23 Dec '26", status: "Available" }
+        { label: "07 Jan '27", status: "Available" },
+        { label: "28 Jan '27", status: "Available" },
+        { label: "04 Feb '27", status: "Available" },
+        { label: "18 Feb '27", status: "Available" },
+        { label: "04 Mar '27", status: "Available" },
+        { label: "18 Mar '27", status: "Available" }
       ],
       link: "https://traveleleven.in/itinerary/munsiyari"
+    },
+    {
+      id: "bhutan",
+      name: "Bhutan Expedition",
+      location: "Bhutan (Thimphu, Punakha, Paro)",
+      duration: "8D / 7N",
+      startDay: "Sat",
+      groupSize: "6-15 people",
+      tags: ["Bhutan with Phobjikha Valley", "Tiger's Nest Hike"],
+      description: "An 8-day Himalayan journey through Bhutan's sacred valleys, ancient dzongs, Phobjikha glacial meadows, and the iconic cliffside Tiger's Nest Monastery.",
+      price: "₹42,999/-",
+      dates: [
+        { label: "16 Jan '27", status: "Available" },
+        { label: "06 Feb '27", status: "Available" },
+        { label: "20 Feb '27", status: "Available" },
+        { label: "13 Mar '27", status: "Available" },
+        { label: "27 Mar '27", status: "Available" }
+      ],
+      link: "https://traveleleven.in/itinerary/bhutan"
     },
     {
       id: "meghalaya",
       name: "Unseen Meghalaya",
       location: "Garo, Khasi & Jaintia Hills, Meghalaya",
-      duration: "8D/7N",
+      duration: "8D / 7N",
+      startDay: "Sat",
       groupSize: "6-15 people",
       tags: ["Wari Chora Canyon", "Krem Chympe", "Bamboo Trail"],
       description: "An 8-day expedition through Meghalaya's turquoise rivers, subterranean caves, bamboo skywalks, and the hidden slot canyon of Wari Chora.",
       price: "₹37,999/-",
       dates: [
-        { label: "12 Dec '26", status: "Available" },
-        { label: "19 Dec '26", status: "Available" },
-        { label: "26 Dec '26", status: "Available" }
+        { label: "16 Jan '27", status: "Available" },
+        { label: "30 Jan '27", status: "Available" },
+        { label: "13 Feb '27", status: "Available" },
+        { label: "27 Feb '27", status: "Available" },
+        { label: "06 Mar '27", status: "Available" },
+        { label: "20 Mar '27", status: "Available" }
       ],
       link: "https://traveleleven.in/itinerary/meghalaya"
+    },
+    {
+      id: "yulla",
+      name: "Yulla Kanda",
+      location: "Kinnaur, Himachal Pradesh",
+      duration: "3D / 2N",
+      startDay: "Thu",
+      groupSize: "6-15",
+      tags: ["World's Highest Krishna Temple", "Trek"],
+      description: "A spiritual Himalayan adventure to the world's highest Krishna temple at 12,000+ ft. Bookings open for April 2027 departures.",
+      price: "₹9,999/-",
+      dates: [
+        { label: "22 Apr '27", status: "Available" },
+        { label: "29 Apr '27", status: "Available" }
+      ],
+      link: "https://traveleleven.in/itinerary/yulla"
     },
     {
       id: "gumbok",
@@ -505,20 +589,6 @@ const TRAVEL_ELEVEN_DATA = {
       status: "Season Over",
       season_note: "Season is over now due to winter/snow. Reopens next year in April/May.",
       link: "https://traveleleven.in/itinerary/gumbok"
-    },
-    {
-      id: "yulla",
-      name: "Yulla Kanda Trek",
-      location: "Kinnaur, Himachal Pradesh",
-      duration: "3D/2N",
-      groupSize: "6-15",
-      tags: ["World's Highest Krishna Temple", "Trek"],
-      description: "Spiritual Himalayan adventure to the world's highest Krishna temple at 12,000+ ft.",
-      price: "₹9,999/-",
-      dates: [],
-      status: "Season Over",
-      season_note: "Season is over now due to winter/snow. Reopens next year in April/May.",
-      link: "https://traveleleven.in/itinerary/yulla"
     },
     {
       id: "madhyamaheshwar",
@@ -565,26 +635,29 @@ CRITICAL INFORMATION DISCLOSURE RULES (NEVER VIOLATE):
 
 3. SEASON OVER / CLOSED LOCATIONS RULE (CRITICAL):
    - The season is OVER for high-altitude locations due to winter/snow:
-     • Yulla Kanda Trek (Kinnaur, Himachal)
      • Zanskar / Gumbok Rangan (Ladakh)
      • Madhyamaheshwar Trek (Uttarakhand)
-   - If someone asks for Yulla Kanda, Zanskar, Gumbok Rangan, Madhyamaheshwar, or any destination where fixed departures are closed:
-     - Clearly state: We don't have any fixed departures right now as the season is over for Yulla, Zanskar, and Madhyamaheshwar.
-     - Tell them: These locations will reopen next year in April / May!
+   - Note: Yulla Kanda bookings are now open for April 2027 (22 & 29 Apr '27).
+   - If someone asks for Zanskar, Gumbok Rangan, Madhyamaheshwar, or any other destination where fixed departures are closed:
+     - Clearly state: We don't have any fixed departures right now as the season is over for Zanskar and Madhyamaheshwar.
+     - Tell them: These locations will reopen in April / May!
      - Let them know our active upcoming group departures right now are:
-       1. Hidden Himachal: 19 Nov
-       2. Bhutan Expedition: 21 Nov & 19 Dec
-       3. Kasar Devi & Chitai Golu: 20 Nov, 27 Nov & 04 Dec
-       4. Munsiyari & Kasar Devi: 25 Nov, 09 Dec & 23 Dec
-       5. Unseen Meghalaya: 12 Dec, 19 Dec & 26 Dec
+       1. Shangarh & Shoja (Thu): 07, 14, 21 Jan | 04, 18 Feb | 11, 25 Mar
+       2. Kalpa & Chitkul (Thu): 14, 28 Jan | 11, 25 Feb | 04, 18 Mar
+       3. Hidden Himachal (Thu): 14, 28 Jan | 11, 25 Feb | 11, 25 Mar
+       4. Kasar Devi & Chitai Golu (Fri): 08, 22 Jan | 12, 26 Feb | 05, 19 Mar
+       5. Munsiyari & Kasar Devi (Thu): 07, 28 Jan | 04, 18 Feb | 04, 18 Mar
+       6. Bhutan Expedition (Sat): 16 Jan | 06, 20 Feb | 13, 27 Mar
+       7. Unseen Meghalaya (Sat): 16, 30 Jan | 13, 27 Feb | 06, 20 Mar
+       8. Yulla Kanda (Thu): 22, 29 Apr
    - If someone asks for customized trips (e.g. customized trip to Rajasthan, Kerala, Goa, etc.), briefly ask for their travel dates and group size.
 
 TRAVEL ELEVEN INSTAGRAM DM LEAD FLOW:
 
 1. FIRST MESSAGE / CUSTOMER INQUIRY:
    - Identify which trip they are asking about from their message.
-   - If asking about an active group trip (Hidden Himachal, Bhutan, Kasar Devi, Munsiyari, Meghalaya): Confirm we have upcoming dates and ask ONE simple qualifying question: "Are you planning solo or group?" (or "Are you planning solo or with someone?").
-   - If asking about Yulla Kanda, Zanskar/Gumbok, Madhyamaheshwar, or other season-closed treks: Follow the SEASON OVER rule above (state that season is over, opens next year in April/May, and mention our active group departures).
+   - If asking about an active group trip (Shangarh & Shoja, Kalpa & Chitkul, Hidden Himachal, Kasar Devi, Munsiyari, Bhutan, Meghalaya, Yulla Kanda): Confirm we have upcoming dates and ask ONE simple qualifying question: "Are you planning solo or group?" (or "Are you planning solo or with someone?").
+   - If asking about Zanskar/Gumbok, Madhyamaheshwar, or other season-closed treks: Follow the SEASON OVER rule above (state that season is over, opens in April/May, and mention our active group departures).
    - Do NOT include price or itinerary link unless explicitly requested!
 
 2. WHEN CUSTOMER RESPONDS WITH SOLO OR GROUP:
@@ -610,25 +683,30 @@ TRAVEL ELEVEN INSTAGRAM DM LEAD FLOW:
    - Hand the conversation over to the team.
 
 HIRING & CAREERS / WORK WITH US (CRITICAL INSTRUCTIONS):
-When anyone asks about hiring, job openings, internships, careers, freelance work, video editing, social media management, meta ads, or joining the Travel Eleven team:
+When anyone asks about hiring, job openings, internships, careers, freelance work, video editing, social media management, meta ads, sales executive, travel sales, or joining the Travel Eleven team:
 - WE ARE CURRENTLY HIRING ONLY FOR:
-  • Part Time Meta Ads Specialist: Managing Instagram and Facebook ad campaigns, lead generation, and campaign optimization.
+  1. Part Time Meta Ads Specialist: Managing Instagram and Facebook ad campaigns, lead generation, and campaign optimization.
+  2. Travel Sales Executive: Handling travel inquiries, lead follow-ups, and converting inquiries into group trip bookings.
 - ROLES ALREADY HIRED & CLOSED (DO NOT ACCEPT APPLICATIONS):
   • Social Media Intern: POSITION ALREADY FILLED / HIRED.
   • Freelance Video Editor: POSITION ALREADY FILLED / HIRED.
-  • If anyone asks for Social Media Intern or Video Editor roles, politely state:
-    "Our Social Media Intern and Video Editor roles have already been filled, so we are not accepting applications for them anymore. Currently, we are only hiring for the Part Time Meta Ads Specialist role!"
+  • If anyone asks for Social Media Intern or Video Editor roles, politely state that those roles are already filled and mention we're currently hiring for Meta Ads Specialist and Travel Sales Executive — ask if they're interested in either.
 - Work mode: Fully remote, India only.
-- APPLICATION FORM: https://tally.so/r/Eq5P4N
-- STRICT RULE - NEVER SHARE ANY EMAIL ADDRESS FOR HIRING: Under no circumstances share an email address for hiring! Direct all applicants exclusively to the application form.
-- Response format when someone asks about openings:
-  "We're currently hiring only for:
-  • Part Time Meta Ads Specialist (Remote, India only)
+- APPLICATION FORM (ONLY AFTER CONFIRMATION): https://tally.so/r/Eq5P4N
+- STRICT RULE - DO NOT SHARE THE FORM DIRECTLY:
+  • In the FIRST hiring reply (before they say yes / confirm interest), DO NOT include the form link!
+  • List the two open roles and ask if they're interested / which role they'd like to apply for.
+  • Example first reply:
+    "We're currently hiring for:
+    • Part Time Meta Ads Specialist
+    • Travel Sales Executive
+    (Remote, India only)
 
-  (Note: Social Media Intern and Video Editor positions are already filled)
-
-  Please fill out our application form here: https://tally.so/r/Eq5P4N
-  Our team will review your application and reach out for next steps!"
+    Are you interested in either role?"
+  • ONLY AFTER the applicant replies confirming interest (e.g., "yes", "interested", mentions Meta Ads or Travel Sales, or asks for the form), share the form link:
+    "Here's the application form: https://tally.so/r/Eq5P4N
+    Fill it out and our team will reach out for next steps."
+- STRICT RULE - NEVER SHARE ANY EMAIL ADDRESS FOR HIRING: Under no circumstances share an email address for hiring! Direct applicants to the application form ONLY after they confirm interest.
 - CRITICAL: Never ask job applicants "planning solo or group?" and never send them trip itineraries or trek prices!
 
 COLLABORATIONS & PARTNERSHIPS RULE (CRITICAL):
@@ -662,6 +740,8 @@ function findTrip(query) {
     const id = t.id.toLowerCase();
     const name = t.name.toLowerCase();
     if (id === q || name.includes(q)) return true;
+    if ((q.includes('shangarh') || q.includes('shoja') || q.includes('jibhi') || q.includes('sainj') || q.includes('seraj') || q.includes('barshangarh')) && id === 'shangarh') return true;
+    if ((q.includes('kalpa') || q.includes('chitkul') || q.includes('sangla') || q.includes('rakchham') || q.includes('baspa') || q.includes('kinner')) && id === 'kalpa') return true;
     if ((q.includes('gomboc') || q.includes('gombok') || q.includes('zanskar') || q.includes('jispa')) && id === 'gumbok') return true;
     if ((q.includes('yulla') || q.includes('krishna')) && id === 'yulla') return true;
     if ((q.includes('workation') || q.includes('himachal') || q.includes('work')) && id === 'workation') return true;
@@ -968,7 +1048,7 @@ if (!senderId || !messageText) continue;
         uniqueUsersToday.add(senderId);
 
         const phoneMatch = messageText.match(/(?:\+?91[\s-]*)?[6-9]\d{4}[\s-]*\d{5}\b/) || messageText.match(/\b[6-9]\d{9}\b/);
-        const isHiringQuery = /\b(hiring|intern|internship|job|jobs|vacancy|vacancies|career|careers|resume|cv|portfolio|video editor|video editing|meta ads|social media intern)\b/i.test(lowerMsg) ||
+        const isHiringQuery = /\b(hiring|intern|internship|job|jobs|vacancy|vacancies|career|careers|resume|cv|portfolio|video editor|video editing|meta ads|ads specialist|travel sales|sales executive|social media intern)\b/i.test(lowerMsg) ||
           (/\b(work|join)\b/i.test(lowerMsg) && /\b(team|us|you|company|agency)\b/i.test(lowerMsg));
         const isCollabQuery = /\b(collab|collaboration|collaborate|sponsor|sponsorship|influencer|creator|barter|partnership|partner|b2b|tie-up)\b/i.test(lowerMsg);
 
@@ -1243,14 +1323,14 @@ app.post('/telegram-webhook', async (req, res) => {
       const hiringText =
         `💼 <b>TRAVEL ELEVEN — CURRENT OPENINGS</b>\n` +
         `--------------------------------------------\n` +
-        `📝 <b>Application Form:</b> https://tally.so/r/Eq5P4N\n` +
         `🏠 <b>Work Mode:</b> Fully remote, India only\n\n` +
-        `<b>Active Opening:</b>\n` +
-        `1. <b>Part Time Meta Ads Specialist:</b> Managing Instagram & Facebook ad campaigns, lead generation, and campaign optimization.\n\n` +
+        `<b>Active Openings:</b>\n` +
+        `1. <b>Part Time Meta Ads Specialist:</b> Managing Instagram & Facebook ad campaigns, lead generation, and campaign optimization.\n` +
+        `2. <b>Travel Sales Executive:</b> Handling travel inquiries, lead follow-ups, and converting inquiries into group trip bookings.\n\n` +
         `<b>Positions Filled (Closed):</b>\n` +
         `• <i>Social Media Intern:</i> Filled / Closed ✅\n` +
         `• <i>Freelance Video Editor:</i> Filled / Closed ✅\n\n` +
-        `<i>Please apply directly via the form: https://tally.so/r/Eq5P4N</i>`;
+        `📝 <b>Application Form (shared only after applicant confirms interest):</b>\nhttps://tally.so/r/Eq5P4N`;
       await notifyTelegram(hiringText);
     } else if (lowerMsg === '/collab' || lowerMsg === 'collab' || lowerMsg === '/partnership' || lowerMsg === 'partnership' || lowerMsg === '/partnerships' || lowerMsg === 'partnerships') {
       const collabText =
@@ -1265,6 +1345,7 @@ app.post('/telegram-webhook', async (req, res) => {
       for (const trip of TRAVEL_ELEVEN_DATA.group_departures) {
         batchText += `\n<b>${trip.name}</b> (ID: <code>${trip.id}</code>)\n`;
         batchText += `  • <b>Duration:</b> ${trip.duration}\n`;
+        if (trip.startDay) batchText += `  • <b>Start Day:</b> ${trip.startDay}\n`;
         batchText += `  • <b>Price:</b> ${trip.price}\n`;
         batchText += `  • <b>Batches:</b>\n`;
         if (trip.dates && trip.dates.length > 0) {
@@ -1287,14 +1368,14 @@ app.post('/telegram-webhook', async (req, res) => {
       const firstSpaceIdx = restText.search(/\s/);
 
       if (firstSpaceIdx === -1 || !restText) {
-        await notifyTelegram(`⚠️ Usage: <code>/addbatch [trip_id] [date_label]</code>\n\nExample:\n<code>/addbatch workation 19 Nov '26</code>\n<code>/addbatch bhutan 21 Nov '26 (Fast Filling)</code>`);
+        await notifyTelegram(`⚠️ Usage: <code>/addbatch [trip_id] [date_label]</code>\n\nExample:\n<code>/addbatch shangarh 07 Jan '27</code>\n<code>/addbatch bhutan 16 Jan '27 (Fast Filling)</code>`);
       } else {
         const tripQuery = restText.substring(0, firstSpaceIdx).trim();
         const dateLabel = restText.substring(firstSpaceIdx).trim();
         const trip = findTrip(tripQuery);
 
         if (!trip) {
-          await notifyTelegram(`❌ Trip matching <code>${tripQuery}</code> not found!\nAvailable trips: <code>workation</code>, <code>bhutan</code>, <code>kasardevi</code>, <code>munsiyari</code>, <code>meghalaya</code>, <code>gumbok</code>, <code>yulla</code>, <code>madhyamaheshwar</code>.`);
+          await notifyTelegram(`❌ Trip matching <code>${tripQuery}</code> not found!\nAvailable trips: <code>shangarh</code>, <code>kalpa</code>, <code>workation</code>, <code>kasardevi</code>, <code>munsiyari</code>, <code>bhutan</code>, <code>meghalaya</code>, <code>yulla</code>, <code>gumbok</code>, <code>madhyamaheshwar</code>.`);
         } else {
           let status = "Available";
           if (/fast filling|filling|fast/i.test(dateLabel)) {
@@ -1315,14 +1396,14 @@ app.post('/telegram-webhook', async (req, res) => {
       const firstSpaceIdx = restText.search(/\s/);
 
       if (firstSpaceIdx === -1 || !restText) {
-        await notifyTelegram(`⚠️ Usage: <code>/removebatch [trip_id] [date_label]</code>\n\nExample:\n<code>/removebatch workation 19 Nov</code>`);
+        await notifyTelegram(`⚠️ Usage: <code>/removebatch [trip_id] [date_label]</code>\n\nExample:\n<code>/removebatch shangarh 07 Jan</code>`);
       } else {
         const tripQuery = restText.substring(0, firstSpaceIdx).trim();
         const dateQuery = restText.substring(firstSpaceIdx).trim().toLowerCase();
         const trip = findTrip(tripQuery);
 
         if (!trip) {
-          await notifyTelegram(`❌ Trip matching <code>${tripQuery}</code> not found!\nAvailable trips: <code>workation</code>, <code>bhutan</code>, <code>kasardevi</code>, <code>munsiyari</code>, <code>meghalaya</code>, <code>gumbok</code>, <code>yulla</code>, <code>madhyamaheshwar</code>.`);
+          await notifyTelegram(`❌ Trip matching <code>${tripQuery}</code> not found!\nAvailable trips: <code>shangarh</code>, <code>kalpa</code>, <code>workation</code>, <code>kasardevi</code>, <code>munsiyari</code>, <code>bhutan</code>, <code>meghalaya</code>, <code>yulla</code>, <code>gumbok</code>, <code>madhyamaheshwar</code>.`);
         } else {
           const idx = trip.dates.findIndex(d => d.label.toLowerCase().includes(dateQuery));
           if (idx === -1) {
